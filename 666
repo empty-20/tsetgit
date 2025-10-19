@@ -1,0 +1,2 @@
+if (Test-Path .git) { Remove-Item .git -Recurse -Force }
+git init
